@@ -1,0 +1,6 @@
+chroma/
+text2sqlai/
+.env
+studentdb
+test.py
+__pycache__/

@@ -1,0 +1,17 @@
+streamlit
+langchain
+langchain_groq
+langchain_core
+langchain_huggingface
+langchain_chroma
+langchain-community
+huggingface-hub
+transformers
+sentence-transformers
+chromadb
+sqlalchemy
+pandas
+sqlparse
+python-dotenv
+sqlglot
+pymysql
